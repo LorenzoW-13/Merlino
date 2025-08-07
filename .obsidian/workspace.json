@@ -1,0 +1,207 @@
+{
+  "main": {
+    "id": "b29a67555df3ba44",
+    "type": "split",
+    "children": [
+      {
+        "id": "8c44fbd97ccd6833",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6535c8bc68cae5e7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "0 Prologo-Evangelista_il_Crudele.md/0- La Strage di Lumail.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "0- La Strage di Lumail"
+            }
+          },
+          {
+            "id": "dd9b0948c6e78670",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Parte 1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Parte 1"
+            }
+          },
+          {
+            "id": "4d15bf93ad8f6f76",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Parte 1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Parte 1"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7b555a458638a8cb",
+    "type": "split",
+    "children": [
+      {
+        "id": "8f1d780e530ebda9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f380bd0abf8933a0",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "1a59532ba42f1115",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "a7936e36aa34a188",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "0960c42f38be31bd",
+    "type": "split",
+    "children": [
+      {
+        "id": "f66d133372dae469",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b0c58cf72f139fff",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "0 Prologo-Evangelista_il_Crudele.md/0- La Strage di Lumail.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 0- La Strage di Lumail"
+            }
+          },
+          {
+            "id": "74941acc100f1f0e",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "0 Prologo-Evangelista_il_Crudele.md/0- La Strage di Lumail.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 0- La Strage di Lumail"
+            }
+          },
+          {
+            "id": "6ba4d14e6f134303",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "149e7b48a1a91e69",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "0 Prologo-Evangelista_il_Crudele.md/0- La Strage di Lumail.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 0- La Strage di Lumail"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "4d15bf93ad8f6f76",
+  "lastOpenFiles": [
+    "Notes.md",
+    "Parte 1.md",
+    "0 Prologo-Evangelista_il_Crudele.md/0- La Strage di Lumail.md",
+    "1 Libro 1 - La Chiesa dell'Alba"
+  ]
+}
